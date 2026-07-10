@@ -8,6 +8,8 @@ The app uses the hosted backend at `https://student-management-system-api-1-yrgi
 
 To publish it with Netlify, push this repository to GitHub, then import the repository in Netlify. The included `netlify.toml` configures the build command and publish folder automatically. Each subsequent push will deploy the latest version.
 
+For Vercel, import the repository and redeploy. The included `vercel.json` explicitly sets Angular's production build output and SPA routing fallback.
+
 ## Development server
 
 To start a local development server, run:
