@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: 'http://localhost:5262/api'
+  apiUrl: 'https://student-management-system-api-1-yrgi.onrender.com/api'
 };
