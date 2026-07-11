@@ -4,7 +4,7 @@ This project was generated using [Angular CLI](https://github.com/angular/angula
 
 ## Live deployment
 
-The app uses the hosted backend at `https://student-management-system-api-1-yrgi.onrender.com/api` for both development and production builds.
+The app uses the hosted backend at `https://student-management-system-api-pgwp.onrender.com/api` for both development and production builds.
 
 To publish it with Netlify, push this repository to GitHub, then import the repository in Netlify. The included `netlify.toml` configures the build command and publish folder automatically. Each subsequent push will deploy the latest version.
 

@@ -1,4 +1,5 @@
 export const environment = {
   production: false,
-  apiUrl: 'http://localhost:5262/api'
+  apiUrl: 'https://student-management-system-api-pgwp.onrender.com/api'
 };
+
